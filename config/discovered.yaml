@@ -770,3 +770,29 @@ companies:
   tags:
   - discovered
   discovered: '2026-11-23'
+- name: Nasdaq
+  ats: greenhouse
+  slug: nasdaq
+  tags:
+  - discovered
+  discovered: '2026-11-30'
+- name: 6Sense
+  ats: greenhouse
+  slug: 6sense
+  tags:
+  - discovered
+  discovered: '2026-11-30'
+- name: wongdoody
+  ats: greenhouse
+  slug: wongdoody
+  tags:
+  - discovered
+  discovered: '2026-11-30'
+- name: Kaleris
+  ats: workday
+  slug: kaleris
+  host: kaleris.wd501.myworkdayjobs.com
+  site: kaleris_careers
+  tags:
+  - discovered
+  discovered: '2026-11-30'
