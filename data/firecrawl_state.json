@@ -1,14 +1,14 @@
 {
  "month": "2026-12",
- "credits_used": 9,
+ "credits_used": 18,
  "pages": {
   "https://builtinpune.in/jobs": {
-   "hash": "8e7efc67620559de7f77",
-   "changed": "2026-11-29T20:39:14+00:00"
+   "hash": "32f5cd8ecb424aba21cc",
+   "changed": "2026-12-02T10:58:12+00:00"
   },
   "https://jobs.apple.com/en-in/search?team=internships-STDNT-INTRN": {
-   "hash": "390e06bbd6034561209c",
-   "changed": "2026-11-27T08:43:49+00:00"
+   "hash": "f442f5aa6d8e5fb6b99a",
+   "changed": "2026-12-02T10:58:01+00:00"
   },
   "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=India": {
    "hash": "efd281dd7edf9bb52edd",
@@ -19,8 +19,8 @@
    "changed": "2026-10-03T03:28:50+00:00"
   },
   "https://www.google.com/about/careers/applications/jobs/results?q=intern&location=India&target_level=INTERN_AND_APPRENTICE": {
-   "hash": "e805d80b79a2b2da813f",
-   "changed": "2026-12-01T02:22:54+00:00"
+   "hash": "664b3c466cc72559daf2",
+   "changed": "2026-12-02T10:58:02+00:00"
   },
   "https://www.kpit.com/careers-graduates/": {
    "hash": "3b030ea5896d5ed8e6c2",
