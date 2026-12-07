@@ -154,12 +154,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-10-03'
-- name: Udemy
-  ats: greenhouse
-  slug: udemy
-  tags:
-  - discovered
-  discovered: '2026-10-03'
 - name: Abacusinsights
   ats: greenhouse
   slug: abacusinsights
@@ -750,14 +744,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-11-23'
-- name: Puma
-  ats: workday
-  slug: puma
-  host: puma.wd502.myworkdayjobs.com
-  site: Jobs_at_Puma
-  tags:
-  - discovered
-  discovered: '2026-11-23'
 - name: Qadinc
   ats: smartrecruiters
   slug: QADInc
@@ -788,11 +774,69 @@ companies:
   tags:
   - discovered
   discovered: '2026-11-30'
-- name: Kaleris
-  ats: workday
-  slug: kaleris
-  host: kaleris.wd501.myworkdayjobs.com
-  site: kaleris_careers
+- name: Hackerrank
+  ats: greenhouse
+  slug: hackerrank
   tags:
   - discovered
-  discovered: '2026-11-30'
+  discovered: '2026-12-07'
+- name: G-P
+  ats: greenhouse
+  slug: globalizationpartners
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Nexus One
+  ats: ashby
+  slug: nexus-cognitive
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Secfix
+  ats: ashby
+  slug: secfix
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Jbtm
+  ats: workday
+  slug: jbtm
+  host: jbtm.wd108.myworkdayjobs.com
+  site: JBT_Marel_Career_Site
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Msd
+  ats: workday
+  slug: msd
+  host: msd.wd5.myworkdayjobs.com
+  site: SearchJobs
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Condenast
+  ats: workday
+  slug: condenast
+  host: condenast.wd115.myworkdayjobs.com
+  site: CondeCareers
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Finance
+  ats: smartrecruiters
+  slug: ixigo
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: HighLevel
+  ats: lever
+  slug: gohighlevel
+  tags:
+  - discovered
+  discovered: '2026-12-07'
+- name: Commure
+  ats: ashby
+  slug: commure
+  tags:
+  - discovered
+  discovered: '2026-12-07'
