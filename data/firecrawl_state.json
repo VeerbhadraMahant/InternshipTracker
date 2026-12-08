@@ -1,14 +1,14 @@
 {
  "month": "2026-12",
- "credits_used": 90,
+ "credits_used": 99,
  "pages": {
   "https://builtinpune.in/jobs": {
-   "hash": "b9e91f643038d5089d22",
-   "changed": "2026-12-06T20:38:37+00:00"
+   "hash": "d622adc08eb15a506600",
+   "changed": "2026-12-08T23:37:10+00:00"
   },
   "https://jobs.apple.com/en-in/search?team=internships-STDNT-INTRN": {
-   "hash": "ca278311b80a1489cee4",
-   "changed": "2026-12-06T20:38:33+00:00"
+   "hash": "3c7420d1be460cb3d23d",
+   "changed": "2026-12-08T23:37:06+00:00"
   },
   "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=India": {
    "hash": "efd281dd7edf9bb52edd",
