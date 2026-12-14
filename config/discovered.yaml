@@ -208,12 +208,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-10-03'
-- name: Eositsolutions
-  ats: greenhouse
-  slug: eositsolutions
-  tags:
-  - discovered
-  discovered: '2026-10-03'
 - name: Appsflyer
   ats: greenhouse
   slug: appsflyer
@@ -648,12 +642,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-11-09'
-- name: Hyphenate
-  ats: ashby
-  slug: hyphenate
-  tags:
-  - discovered
-  discovered: '2026-11-09'
 - name: RosaicLabs
   ats: lever
   slug: rosaiclabs
@@ -768,12 +756,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-11-30'
-- name: wongdoody
-  ats: greenhouse
-  slug: wongdoody
-  tags:
-  - discovered
-  discovered: '2026-11-30'
 - name: Hackerrank
   ats: greenhouse
   slug: hackerrank
@@ -840,3 +822,61 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-07'
+- name: Greenlandinvestmentmanagement
+  ats: greenhouse
+  slug: greenlandinvestmentmanagement
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Bursonglobalcareers
+  ats: greenhouse
+  slug: bursonglobalcareers
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Xometry
+  ats: greenhouse
+  slug: xometry
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: CodeRabbit
+  ats: ashby
+  slug: coderabbit
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Perplexity
+  ats: ashby
+  slug: perplexity
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Versigent
+  ats: workday
+  slug: versigent
+  host: versigent.wd115.myworkdayjobs.com
+  site: VERSIGENT_CAREERS
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Wri
+  ats: workday
+  slug: wri
+  host: wri.wd501.myworkdayjobs.com
+  site: WRI_India
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Nielseniq
+  ats: smartrecruiters
+  slug: NielsenIQ
+  tags:
+  - discovered
+  discovered: '2026-12-14'
+- name: Wayground (formerly Quizizz)
+  ats: lever
+  slug: Wayground
+  tags:
+  - discovered
+  discovered: '2026-12-14'
