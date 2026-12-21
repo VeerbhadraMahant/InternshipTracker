@@ -38,14 +38,6 @@ companies:
   - startup
   - ai
   discovered: '2026-10-03'
-- name: Composio
-  ats: ashby
-  slug: composio
-  tags:
-  - india
-  - startup
-  - ai
-  discovered: '2026-10-03'
 - name: Weekdayworks
   ats: lever
   slug: weekdayworks
@@ -528,18 +520,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-10-26'
-- name: Semgrep
-  ats: ashby
-  slug: semgrep
-  tags:
-  - discovered
-  discovered: '2026-10-26'
-- name: Rivianvw Tech
-  ats: ashby
-  slug: rivianvw.tech
-  tags:
-  - discovered
-  discovered: '2026-10-26'
 - name: SmartRecruiters
   ats: smartrecruiters
   slug: SWIGGY
@@ -615,12 +595,6 @@ companies:
 - name: ShyftLabs
   ats: lever
   slug: shyftlabs
-  tags:
-  - discovered
-  discovered: '2026-11-09'
-- name: Nirmata
-  ats: greenhouse
-  slug: nirmata
   tags:
   - discovered
   discovered: '2026-11-09'
@@ -788,22 +762,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-07'
-- name: Msd
-  ats: workday
-  slug: msd
-  host: msd.wd5.myworkdayjobs.com
-  site: SearchJobs
-  tags:
-  - discovered
-  discovered: '2026-12-07'
-- name: Condenast
-  ats: workday
-  slug: condenast
-  host: condenast.wd115.myworkdayjobs.com
-  site: CondeCareers
-  tags:
-  - discovered
-  discovered: '2026-12-07'
 - name: Finance
   ats: smartrecruiters
   slug: ixigo
@@ -852,22 +810,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-14'
-- name: Versigent
-  ats: workday
-  slug: versigent
-  host: versigent.wd115.myworkdayjobs.com
-  site: VERSIGENT_CAREERS
-  tags:
-  - discovered
-  discovered: '2026-12-14'
-- name: Wri
-  ats: workday
-  slug: wri
-  host: wri.wd501.myworkdayjobs.com
-  site: WRI_India
-  tags:
-  - discovered
-  discovered: '2026-12-14'
 - name: Nielseniq
   ats: smartrecruiters
   slug: NielsenIQ
@@ -880,3 +822,216 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-14'
+- name: Citi
+  ats: workday
+  slug: citi
+  host: citi.wd5.myworkdayjobs.com
+  site: '2'
+  tags:
+  - pune
+  - mumbai
+  discovered: '2026-12-21'
+- name: Morgan Stanley
+  ats: workday
+  slug: ms
+  host: ms.wd5.myworkdayjobs.com
+  site: External
+  tags:
+  - mumbai
+  discovered: '2026-12-21'
+- name: Penumbra
+  ats: lever
+  slug: penumbrainc
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Certik
+  ats: lever
+  slug: certik
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Extreme Networks
+  ats: lever
+  slug: extremenetworks
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Ion
+  ats: lever
+  slug: ion
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Wahed
+  ats: lever
+  slug: wahed.com
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: 100Ms
+  ats: lever
+  slug: 100ms
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Sigmoid
+  ats: greenhouse
+  slug: sigmoid
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: AlphaGrep Securities
+  ats: greenhouse
+  slug: alphagrepsecurities
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: SonicWall
+  ats: greenhouse
+  slug: sonicwall
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: CommerceIQ
+  ats: greenhouse
+  slug: commerceiq
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Konovo
+  ats: greenhouse
+  slug: konovo
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Precision AQ
+  ats: greenhouse
+  slug: precisionaq
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Sezzle
+  ats: greenhouse
+  slug: sezzle
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Zynga
+  ats: greenhouse
+  slug: zyngacareers
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Zscaler
+  ats: greenhouse
+  slug: zscaler
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: qlub
+  ats: ashby
+  slug: qlub
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Colonist
+  ats: ashby
+  slug: colonist
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Pear Vc
+  ats: ashby
+  slug: Pear-VC
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Pebl
+  ats: ashby
+  slug: pebl
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Exa
+  ats: ashby
+  slug: exa
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Plaud
+  ats: ashby
+  slug: Plaud
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Collinear AI
+  ats: ashby
+  slug: collinear-ai
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Axelera
+  ats: ashby
+  slug: axelera
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Parspec
+  ats: ashby
+  slug: parspec
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Kognitos
+  ats: ashby
+  slug: Kognitos
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Altera
+  ats: workday
+  slug: altera
+  host: altera.wd1.myworkdayjobs.com
+  site: Altera
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Path
+  ats: workday
+  slug: path
+  host: path.wd1.myworkdayjobs.com
+  site: External
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Wri
+  ats: workday
+  slug: wri
+  host: wri.wd501.myworkdayjobs.com
+  site: WRI_India
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Russell
+  ats: workday
+  slug: russell
+  host: russell.wd5.myworkdayjobs.com
+  site: russellinvestments
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: Wexinc
+  ats: workday
+  slug: wexinc
+  host: wexinc.wd5.myworkdayjobs.com
+  site: WEXInc
+  tags:
+  - discovered
+  discovered: '2026-12-21'
+- name: MDCalc
+  ats: ashby
+  slug: mdcalc
+  tags:
+  - discovered
+  discovered: '2026-12-21'
