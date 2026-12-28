@@ -822,23 +822,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-14'
-- name: Citi
-  ats: workday
-  slug: citi
-  host: citi.wd5.myworkdayjobs.com
-  site: '2'
-  tags:
-  - pune
-  - mumbai
-  discovered: '2026-12-21'
-- name: Morgan Stanley
-  ats: workday
-  slug: ms
-  host: ms.wd5.myworkdayjobs.com
-  site: External
-  tags:
-  - mumbai
-  discovered: '2026-12-21'
 - name: Penumbra
   ats: lever
   slug: penumbrainc
@@ -959,12 +942,6 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-21'
-- name: Plaud
-  ats: ashby
-  slug: Plaud
-  tags:
-  - discovered
-  discovered: '2026-12-21'
 - name: Collinear AI
   ats: ashby
   slug: collinear-ai
@@ -989,49 +966,51 @@ companies:
   tags:
   - discovered
   discovered: '2026-12-21'
-- name: Altera
-  ats: workday
-  slug: altera
-  host: altera.wd1.myworkdayjobs.com
-  site: Altera
-  tags:
-  - discovered
-  discovered: '2026-12-21'
-- name: Path
-  ats: workday
-  slug: path
-  host: path.wd1.myworkdayjobs.com
-  site: External
-  tags:
-  - discovered
-  discovered: '2026-12-21'
-- name: Wri
-  ats: workday
-  slug: wri
-  host: wri.wd501.myworkdayjobs.com
-  site: WRI_India
-  tags:
-  - discovered
-  discovered: '2026-12-21'
-- name: Russell
-  ats: workday
-  slug: russell
-  host: russell.wd5.myworkdayjobs.com
-  site: russellinvestments
-  tags:
-  - discovered
-  discovered: '2026-12-21'
-- name: Wexinc
-  ats: workday
-  slug: wexinc
-  host: wexinc.wd5.myworkdayjobs.com
-  site: WEXInc
-  tags:
-  - discovered
-  discovered: '2026-12-21'
 - name: MDCalc
   ats: ashby
   slug: mdcalc
   tags:
   - discovered
   discovered: '2026-12-21'
+- name: Planet
+  ats: greenhouse
+  slug: planetlabs
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Orion Innovation
+  ats: greenhouse
+  slug: orioninnovation
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Phdata
+  ats: greenhouse
+  slug: phdata
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Lexsi Labs
+  ats: ashby
+  slug: Lexsi-Labs
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Getwingapp
+  ats: lever
+  slug: getwingapp
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Smart Working Solutions
+  ats: lever
+  slug: smart-working-solutions
+  tags:
+  - discovered
+  discovered: '2026-12-28'
+- name: Talos
+  ats: ashby
+  slug: talos-trading
+  tags:
+  - discovered
+  discovered: '2026-12-28'
